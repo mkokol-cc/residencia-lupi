@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "repository": {
+    "name": "residencia-lupi",
+    "url": "https://github.com/mkokol-cc/residencia-lupi",
+    "visibility": "PUBLIC",
+    "type": "fullstack-monorepo",
+    "status": "activo/reciente",
+    "is_demo": false,
+    "created_at": "2025-12-17",
+    "last_activity": "2026-03-26",
+    "default_branch": "main"
+  },
+  "technical": {
+    "languages": [
+      "HTML",
+      "Java",
+      "PLpgSQL",
+      "SCSS",
+      "TypeScript"
+    ],
+    "frameworks": [
+      "Angular CLI workspace",
+      "Angular ^17.3.0",
+      "Spring Boot (Maven)",
+      "Spring Data JPA",
+      "Spring Security",
+      "Spring Web",
+      "TypeScript"
+    ],
+    "libraries": [
+      "Angular Material",
+      "JJWT",
+      "Lombok",
+      "RxJS",
+      "Springdoc OpenAPI/Swagger",
+      "jsPDF"
+    ],
+    "databases": [
+      "H2",
+      "PostgreSQL"
+    ],
+    "architecture": [
+      "Capa de controladores (Spring MVC/REST)",
+      "Capa de repositorios (Spring Data)",
+      "Capa de servicios",
+      "Configuración de seguridad Spring Security"
+    ],
+    "integrations": [],
+    "infrastructure": [],
+    "testing_tools": [
+      "Pruebas Java (src/test)",
+      "Pruebas unitarias frontend (*.spec.ts)"
+    ],
+    "capabilities": [
+      "API REST",
+      "Autenticación JWT",
+      "Consumo HTTP desde frontend Angular",
+      "Documentación OpenAPI",
+      "Filtro JWT por request",
+      "HTTP Interceptors (Angular)",
+      "Hashing de contraseñas",
+      "Persistencia ORM (JPA/Hibernate)",
+      "Route Guards (Angular)",
+      "Routing SPA",
+      "Seguridad aplicativa"
+    ]
+  },
+  "functional": {
+    "domain": "residencia/hotel/gestión alojamiento",
+    "main_objective": "Proyecto fullstack-monorepo en dominio residencia/hotel/gestión alojamiento (objetivo inferido).",
+    "implemented_features": [
+      "Exposición de endpoints REST (evidencia: 12 mapeos detectados)",
+      "Capa de controladores backend (9 archivos)",
+      "Capa/servicios de lógica de negocio (24 archivos detectados)",
+      "Acceso a datos con repositorios Spring Data (8 archivos)",
+      "Interfaz frontend basada en componentes Angular (35 componentes)",
+      "Mecanismos de autenticación/autorización (indicios en código/config)",
+      "Presencia de pruebas automatizadas (25 archivos de test/spec)",
+      "Generación/exportación de PDF (indicio)",
+      "Manejo de archivos/uploads (indicio)"
+    ],
+    "partial_features": [
+      "Pipeline CI/CD"
+    ],
+    "planned_features": []
+  },
+  "evaluation": {
+    "technical_complexity": 7,
+    "implementation_depth": 8,
+    "technical_quality": 7,
+    "professional_relevance": 7,
+    "portfolio_potential": 8,
+    "documentation_quality": 7,
+    "confidence": 8
+  },
+  "professional_profiles": [
+    "Backend Developer",
+    "Java Developer",
+    "Frontend Developer",
+    "Angular Developer",
+    "Full Stack Developer",
+    "QA Automation (básico)"
+  ],
+  "limitations": [
+    "No se observó configuración de CI/CD en los archivos inspeccionados."
+  ],
+  "analysis": {
+    "date": "2026-12-09",
+    "version": 1,
+    "completeness": "alta (cobertura amplia de archivos clave)",
+    "files_inspected": 70,
+    "files_total": 32666
+  }
+}
